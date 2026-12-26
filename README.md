@@ -22,15 +22,17 @@ If your agent can't open a web address or save files, download [anti-ai-slop-des
 
 ## What is in the file
 
-| Part | What it holds |
+| Section | What it holds |
 |---|---|
-| 1 | The short version: twelve rules |
-| 2 | The floor: honesty, function, access |
-| 3 | States: thirty screen states, with empty, loading and error in detail |
-| 4 | Reflexes: what models produce when nobody chose, dated 24 December 2026 |
-| 5 | Craft: the numbers good work is measured against |
-| 6 | The check to run before showing anything |
-| 7 | Where good sources disagree, and the default the file takes |
+| 1. Core principles | Twelve enduring rules |
+| 2. My design taste | Default visual direction, palette, type, materiality, motion, and voice (edit or waive for your own brand) |
+| 3. The floor (do and don't) | Honesty, function, and accessibility |
+| 4. Do's: craft standards | Positive craft standards across colour, type, layout, motion, copy, and data |
+| 5. Don'ts: AI slop reflexes | Defaults models produce when nobody chose, dated 24 December 2026 |
+| 6. Interactive states (do and don't) | Thirty screen states, with empty, loading, error, component states, and ugly data tests |
+| 7. Pre-ship checklist | Ten checks to run before showing anything |
+| 8. Where good sources disagree | Contested questions and the default this file takes |
+| 9. Sources | Every source linked and grouped by category |
 
 The file was compiled from Wikipedia's AI-cleanup pages, 23 published anti-slop rule sets and essays, the major design systems and WCAG 2.2. Every source is linked at the end of the file.
 
